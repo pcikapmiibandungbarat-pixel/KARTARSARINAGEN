@@ -1,0 +1,6 @@
+{
+  "name": "Karang Taruna Desa Sarinagen",
+  "description": "Website resmi Karang Taruna Desa Sarinagen, menampilkan profil, program, dan potensi pemuda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
